@@ -22,10 +22,59 @@ om de data op te kunnen schonen heb ik de data in een formaat nodig dat ik er wa
 
 Alles werkt naar behoren en ik was al erg tevreden met het resultaat, dacht ik toch dat dit beter kon.
 Ik had namelijk alles in for loop geschreven. 
+```
+for(let item of geo){
+    if(!isNumber(item)){
+      if(item.startsWith("(")){
+        //dit haalt de haakjes weg van de item
+        newDataArray.push(item.replace(/[()]/g, ""));
+      }
+    }
+    if(item.includes("°")){
+      // Als je in deze if statement komt dan is het item in DMS formaat genoteerd
+      let dms = item.split(/[^\d\w\.]+/);
+      let lat = convertDMS(dms[0], dms[1], dms[2], dms[3]);
+      let long = convertDMS(dms[4], dms[5], dms[6], dms[7]);
+      // Door de kracht van javascript word door latlong een string omdat de komma ook als een string geconcat word
+      const latlong = lat + "," +  long;
+      newDataArray.push(latlong);
+    }
+    if(isNumber(item) && !item.includes("°")){
+      // als het niet in dms formaat is en als het een getal is dan is hij gewoon goed.
+      newDataArray.push(item);
+    }
+  }
+```
 
 Nu heb ik mijn opschoon functie herschreven met Array.map en dat brengt gelijk een voordeel met zich mee.
 1 ik hoef niet meer array op te slaan in een variable.
 2 ik hoef de array niet te muteren map maakt er namelijk een copy van.
+```
+  const newData = geo.map(item => {
+    if(!isNumber(item)){
+      if(item.startsWith("(")){
+        //dit haalt de haakjes weg van de item
+        // newDataArray.push(item.replace(/[()]/g, ""));
+        return item.replace(/[()]/g, "");
+      }
+      }
+      if(item.includes("°")){
+        // Als je in deze if statement komt dan is het item in DMS formaat genoteerd
+        let dms = item.split(/[^\d\w\.]+/);
+        let lat = convertDMS(dms[0], dms[1], dms[2], dms[3]);
+        let long = convertDMS(dms[4], dms[5], dms[6], dms[7]);
+        // Door de kracht van javascript word door latlong een string omdat de komma ook als een string geconcat word
+        const latlong = lat + "," +  long;
+        // newDataArray.push(latlong);
+        return latlong;
+      }
+      if(isNumber(item) && !item.includes("°")){
+        // als het niet in dms formaat is en als het een getal is dan is hij gewoon goed.
+        // newDataArray.push(item);
+        return item;
+      }
+  }).filter(item => {return item != null})
+```
 
 het probleem wat ik nu had is dat mijn nieuwe array undefined slots bevatte.
 dit waren de items die ik niet kon returnen omdat deze gewoon onbreekbaar waren of leeg.
