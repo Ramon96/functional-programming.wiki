@@ -1,8 +1,12 @@
 ## Concept
+Aller eerst heb gekeken welke onderwerp mij het meest aanspreekt. 
+Ik vond maskers het meest intressante. Ik zat eerst te denken om doormiddel van een tijdlijn te laten zien hoeveel maskers er gevonden zijn door de jaren heen (per continent). Maar ik liep al gouw tegen een probleem aan. De jaartallen staan niet goed genoteerd. 
 
-Waar moet ik mijn masker halen? 
-Mijn concept is dat je kan kiezen uit specifieke gelegenheden bijvoorbeeld dansen.
-Na het kiezen van je gelegenheid kan je zien waar op de wereld je een masker kan vinden met het onderwerp masker in zijn beschrijving. 
+Toen ik mijn idee aan Richard aan het pitchen was zag ik dat veel klasgenoten een soort gelijke concept hadden bedacht. Toen kaarte Richard het probleem van de jaartallen aan. Toch hielp hij de meeste mensen om toch niet iets leuks te kunnen maken van zijn concept, inclusief ik. Richard gaf aan dat de maskers ook een functie meekrijgen. Hij zei dat het leuk zou zijn als ik daar misschien iets mee doe, en daar was ik het mee eens. 
+
+
+### Wereldwijd de maskers per functie
+Het idee is dat je op een wereld kaart maskers te zien krijgt per functie. Ik hoop dat er een trend uitkomt. Misschien zie je dat mensen in indonesie veel maskers hebben met feest of wellicht verschilt dit per land wel heel erg. Ik hoop met deze visualisatie een intressant patroon terug te kunnen zien. 
 
 ## Schetsen
 ![Kies een category](https://github.com/Ramon96/functional-programming/blob/master/documentation/category.jpg)
