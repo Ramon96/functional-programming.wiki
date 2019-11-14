@@ -30,3 +30,31 @@ Ik heb hier geleerd hoe je met de kleinste moeite interactie kan toevoegen wat g
 
 Op dit punt begon ik wel het idee te krijgen dat ik D3 een beetje begon te snappen. 
 
+## Iterreren tot het einde
+Je kan in vizhub heel mooi je projecten **Forken** Dit vond ik fantastisch, als ik dan even snel iets wilde uitproberen maakte ik gewoon een fork en dat wist ik dat ik gerust een versie terug kan gaan.
+
+Ik zat ontzettend in de knoei toen ik hard coded data op een kaart probeerde te plotten. Dan was de return value niet goed, dan kreeg ik in de console te horen dat ik een NaN (not a number) meegeef. Ik kon mijn haren wel uit mijn kop trekken. Toen kwam ik uiteindelijk op [dit voorbeeldje](http://bl.ocks.org/lokesh005/7640d9b562bf59b561d6) terecht.
+
+Ik probeer het uit, en wat? **het werkt!** (Een dag voor de oplevering kwam ik erachter dat mijn docent Laurens een heel mooi voorbeeldje had geschreven wat een hele hoop hoofdpijn had kunnen besparen)
+[Dit is de uitkomst hiervan](https://vizhub.com/Ramon96/60ad57fdbc6349e69b5ad05f3461127b)
+
+Nu was ik eigenlijk niet ver meer van huis. 
+Mijn missie's waren nu als volgt
+* haal de gewenste data op uit Sparql
+* tover deze data op in een form dat ik deze kan plotten op de kaart
+* haal de categorien op
+
+En uiteindelijk is dit mijn eindresultaat
+
+
+### Klein probleempje
+Er zijn 2 problemen waar ik nog niet helemaal over uit ben maar wel over na heb gedacht.
+**Probleem 1**
+de eerste category haalt 10.000 maskers op en dit het limit van mijn endpoint. 
+Ik heb besloten om mij niet teveel bezig te houden met dit obstakel. Ik word er uiteindelijk niet op beoordeeld wat ik allemaal met sparql kan en D3 is met de tijd die ik heb al een groot genoegen uitdaging voor mij.
+
+
+**Probleem 2**
+Er zijn mogelijk punten op de kaart die precies dezelfde lat en long waardes hebben als andere maskers. 
+Ik zou dit misschien kunnen oplossen doormiddel van een heatmap, alleen dan wordt het moeilijk om mogelijk onderscheid te maken tussen de categorien, dat is de rede dat ik niet voor deze oplossing heb gekozen. 
+Ook zou ik het bolletje groter kunnen maken, maar dan lijkt het net alsof er heel veel van dezelfde masker op die locatie zit dus dat zou de vekeerde indruk overbrengen. Daarom heb ik ervoor gekozen om dit niet te bestrijden.
