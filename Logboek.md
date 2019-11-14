@@ -16,3 +16,15 @@ Het viel me op dat sommige voorwerpen misschien maar 50 jaar oud zijn. Ik had me
 ## Vrijdag 8 November
 
 Ik heb me vandaag veel bezig gehouden met documentatie misschien helpt dat om tot een concept te komen waar ik tevreden mee kan zijn. Voornamelijk bezig gehouden met het uitleggen van functioneel programmaren, wat mij weer op het denken zet. 
+
+## Maandag 11 November
+We hebben vandaag een best relevante colege gehad van Bart Spaan. Hij werkte veel met data visualisatie en dat hij met behulp van Vue, Glitch en Observable. Erg intressant. We hebben deze dag onze eerste college's over D3 gehad en met SVG gewerkt. 
+
+## Dinsdag 12 November
+Ik heb deze dag voornamelijk besteed aan het werken van mij Wiki van Front-end applications.
+
+## Woensdag 13 November
+Ik heb deze dag besteed aan het kijken van D3 tutorials. Ontzettend veel van geleerd en had zeker het idee dat ik erg productief was deze dag. Ik ben niet echt tegen obstakels aan gelopen. Ik vind het super leuk om met D3 te werken en ik voel me weer gemotiveerd in school.
+
+## Donderdag 14 November
+Tomas was gister ziek. Ik heb hem geholpen om hem weer up to speed te brengen met de rest. We hebben samen gekeken hoe we in D3 onze data in konden laden en hoe we een kleur Ordinal konden toevoegen. Wederom heb ik deze dag ontzettend veel geleerd. Ook heb ik vandaag m'n sparql query geschreven en deze ingeladen in het project.
