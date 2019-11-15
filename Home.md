@@ -23,3 +23,9 @@ De data die ik nodig denk te hebben zijn
 * de Functie van het object
 
 [Hier kan je lezen hoe ik dit heb aangepakt](https://github.com/Ramon96/functional-programming/wiki/1.5-De-spaqrl-Query)
+
+## Hoe verder
+Ik wil later ook nog interactie toevoegen aan mijn project
+Ik zat eraan te denken dat als je op een van de punten hovered dat je dan een vakje ziet verschijnen waar een afbeelding en titel bij staan.
+
+Ook lijkt het me een toffe interactie om aan het idee toe te voegen dat je over de legenda kan hoveren en dat dan alleen die categorie highlight.
