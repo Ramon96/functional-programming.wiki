@@ -13,6 +13,10 @@ Het idee is dat je op een wereld kaart maskers te zien krijgt per functie. Ik ho
 Je kan een categorie kiezen waarvoor je een masker nodig hebt.
 ![schets 2](https://github.com/Ramon96/functional-programming/blob/master/documentation/map.jpg)
 Op de kaart kan je zien waar het masker vandaan komt.
+
+### Wat uitprobeersel
+![linechart](https://github.com/Ramon96/functional-programming/blob/master/documentation/line.jpg?raw=true)
+![nog een map schets](https://github.com/Ramon96/functional-programming/blob/master/documentation/plot%20schets.jpg?raw=true)
 ## Data variabelen
 De data die ik nodig denk te hebben zijn 
 * de Lat en Long waarde's van het object
