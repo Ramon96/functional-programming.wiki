@@ -6,7 +6,7 @@ Toen ik mijn idee aan Richard aan het pitchen was zag ik dat veel klasgenoten ee
 
 
 ### Wereldwijd de maskers per functie
-Het idee is dat je op een wereld kaart maskers te zien krijgt per functie. Ik hoop dat er een trend uitkomt. Misschien zie je dat mensen in indonesie veel maskers hebben met feest of wellicht verschilt dit per land wel heel erg. Ik hoop met deze visualisatie een intressant patroon terug te kunnen zien. 
+Het idee is dat je op een wereld kaart maskers te zien krijgt per functie. Ik hoop dat er een trend uitkomt. Misschien zie je dat mensen in Indonesia veel maskers hebben met feest of wellicht verschilt dit per land wel heel erg. Ik hoop met deze visualisatie een interessant patroon terug te kunnen zien. 
 
 ## Schetsen
 ![Kies een category](https://github.com/Ramon96/functional-programming/blob/master/documentation/category.jpg)
@@ -14,5 +14,8 @@ Je kan een categorie kiezen waarvoor je een masker nodig hebt.
 ![schets 2](https://github.com/Ramon96/functional-programming/blob/master/documentation/map.jpg)
 Op de kaart kan je zien waar het masker vandaan komt.
 ## Data variabelen
-De data die ik nodig denk te hebben zijn maskers en specifiek daarop waar een woord in het onderwerp bevat.
-Deze kan ik momenteel nog niet verkrijgen.
+De data die ik nodig denk te hebben zijn 
+* de Lat en Long waarde's van het object
+* de Functie van het object
+
+[Hier kan je lezen hoe ik dit heb aangepakt](https://github.com/Ramon96/functional-programming/wiki/1.5-De-spaqrl-Query)
